@@ -6,12 +6,13 @@ export const getReport = (id) => api.get(`/reports/${id}`).then((r) => r.data);
 export const deleteReport = (id) => api.delete(`/reports/${id}`);
 
 // Reports with a photo are sent as multipart/form-data; the API uploads it to Cloudinary.
-function buildFormData({ title, description, category, locationText, imageUri }) {
+function buildFormData({ title, description, category, locationText, imageUri, status }) {
   const form = new FormData();
   form.append('title', title);
   form.append('description', description);
   form.append('category', category);
   form.append('locationText', locationText);
+  if (status) form.append('status', status); // only sent when editing
   if (imageUri && !imageUri.startsWith('http')) {
     const name = imageUri.split('/').pop() || 'photo.jpg';
     const ext = name.split('.').pop()?.toLowerCase();

@@ -21,5 +21,5 @@ export default function EditReportScreen() {
     router.dismissAll();
   }
 
-  return <ReportForm initial={report} submitLabel="Guardar cambios" onSubmit={handleSubmit} />;
+  return <ReportForm mode="edit" initial={report} submitLabel="Guardar cambios" onSubmit={handleSubmit} />;
 }

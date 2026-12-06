@@ -39,7 +39,11 @@ export const shadow = {
 
 export const CATEGORIES = ['Luminarias', 'Baches', 'Mobiliario', 'Fugas'];
 
+// MaterialIcons names used on the category chips (edit screen).
+export const CATEGORY_ICONS = { Luminarias: 'lightbulb', Baches: 'construction', Mobiliario: 'chair', Fugas: 'water-drop' };
+
 // Status values must match the backend enum.
+export const STATUS_LIST = ['Pendiente', 'En proceso', 'Resuelto'];
 export const STATUSES = {
   Pendiente: { bg: colors.warningContainer, fg: colors.warning },
   'En proceso': { bg: colors.infoContainer, fg: colors.info },
