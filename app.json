@@ -16,7 +16,10 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "package": "com.entornolibre.app"
+      "package": "com.entornolibre.app",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -29,9 +32,19 @@
         "expo-image-picker",
         {
           "photosPermission": "EntornoLibre necesita acceso a tus fotos para adjuntar evidencia.",
-          "cameraPermission": "EntornoLibre necesita la c\u00e1mara para fotografiar el problema."
+          "cameraPermission": "EntornoLibre necesita la cámara para fotografiar el problema."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "759379bd-83d5-46a5-bd0d-95f03b32ff67"
+      }
+    }
   }
 }
