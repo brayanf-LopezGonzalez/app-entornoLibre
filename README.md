@@ -1,6 +1,13 @@
 # EntornoLibre (app móvil)
 
-App de reportes de incidencias (Expo + React Native). Proyecto final de móviles, opción A.
+App de reportes de incidencias (Expo + React Native).
+
+## Entregables del Proyecto
+1. **Diseño de Pantallas (UI):** [Ver mockups en Google Stitch](https://stitch.google.com/projects/10398469523665493735)
+2. **Repositorio del Backend:** [Ver código fuente y `schema.prisma` en GitHub](https://github.com/DiegoOntiveros/api-entornoLibre)
+3. **Repositorio de la App Móvil:** [Ver código fuente en GitHub](https://github.com/brayanf-LopezGonzalez/app-entornoLibre)
+4. **Archivo Ejecutable (`.apk`):** [Descargar APK para Android](https://drive.google.com/file/d/1htHojGKWRxTJJD7-MClf6tzua2oRx1xw/view?usp=sharing)
+5. **Video Demostrativo (Respaldo):** [Ver grabación de flujo completo (máx. 2 min)](https://drive.google.com/file/d/1-pTC49mbrrUxLpDvfBWXp4LV5GPfDes7/view?usp=sharing)
 
 ## Requisitos
 - Node.js LTS
@@ -9,7 +16,7 @@ App de reportes de incidencias (Expo + React Native). Proyecto final de móviles
 ## Arrancar
 ```bash
 npm install
-cp .env.example .env      # y pon la URL de la API de Diego
+cp .env.example .env 
 npx expo start
 ```
 Escanea el QR con Expo Go.
