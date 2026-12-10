@@ -64,6 +64,15 @@ export default function ReportForm({ mode = 'create', initial = {}, submitLabel,
         imageUri,
         ...(isEdit ? { status } : {}),
       });
+
+      if(!isEdit) {
+        setTitle('');
+        setDescription('');
+        setCategory(CATEGORIES[0]);
+        setLocationText('');
+        setImageUri(null);
+      }
+      
     } catch (error) {
       Alert.alert('No se pudo guardar', getErrorMessage(error));
     } finally {
